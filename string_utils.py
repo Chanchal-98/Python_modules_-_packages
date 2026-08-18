@@ -1,5 +1,5 @@
 # Capitalize Word
-def capitalize_word(text):
+def capitalize_words(text):
     return text.title()
 
 
@@ -10,5 +10,5 @@ def reverse_string(text):
 
 # Word count
 def word_count(text):
-    word = len(text)
+    word = len(text.split())
     return word
